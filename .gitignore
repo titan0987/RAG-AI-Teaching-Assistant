@@ -1,0 +1,12 @@
+api_keys.py
+embeddings.joblib
+prompt.txt
+__pycache__/
+.env
+jsons/
+my_vector_db/
+new_jsons/
+unused/
+videos/
+audios/
+.vscode/
